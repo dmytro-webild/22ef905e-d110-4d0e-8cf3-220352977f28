@@ -7,12 +7,9 @@ import FaqSplitText from '@/components/sections/faq/FaqSplitText';
 import FeatureCardEight from '@/components/sections/feature/FeatureCardEight';
 import FooterBaseReveal from '@/components/sections/footer/FooterBaseReveal';
 import HeroBillboardGallery from '@/components/sections/hero/HeroBillboardGallery';
-import MetricCardFourteen from '@/components/sections/metrics/MetricCardFourteen';
 import NavbarStyleCentered from '@/components/navbar/NavbarStyleCentered/NavbarStyleCentered';
-import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
 import TestimonialAboutCard from '@/components/sections/about/TestimonialAboutCard';
-import TestimonialCardSix from '@/components/sections/testimonial/TestimonialCardSix';
-import { Building2, Phone, Clock } from "lucide-react";
+import { Building2 } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -51,6 +48,8 @@ export default function LandingPage() {
         { imageSrc: "http://img.b2bpic.net/free-photo/elegant-businessman-office-table-looking-thoughtfully-window_1098-19179.jpg", imageAlt: "Executive Office" },
       ]}
       mediaAnimation="slide-up"
+      tagAnimation="blur-reveal"
+      buttonAnimation="slide-up"
     />
   </div>
 
@@ -63,7 +62,8 @@ export default function LandingPage() {
       subdescription="Our facility provides fully-serviced office spaces and retail outlets designed to meet the dynamic needs of modern professionals."
       icon={Building2}
       imageSrc="http://img.b2bpic.net/free-photo/business-meeting-cafe_53876-15162.jpg"
-      mediaAnimation="opacity"
+      mediaAnimation="slide-up"
+      tagAnimation="slide-up"
     />
   </div>
 
@@ -78,6 +78,8 @@ export default function LandingPage() {
       ]}
       title="Our Premier Services"
       description="We offer comprehensive business solutions to help your organization scale successfully in the heart of the capital."
+      tagAnimation="slide-up"
+      buttonAnimation="slide-up"
     />
   </div>
 
@@ -92,6 +94,7 @@ export default function LandingPage() {
       ]}
       textarea={{ name: "message", placeholder: "Your inquiry...", rows: 4 }}
       imageSrc="http://img.b2bpic.net/free-photo/facades-with-reflections_1127-2170.jpg"
+      mediaAnimation="blur-reveal"
     />
   </div>
 
